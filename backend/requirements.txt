@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pymupdf
+sentence-transformers
+sqlite-vec
+pydantic
+python-multipart
+# Phase 5 answer generation (Flan-T5 default backend; T5 needs sentencepiece)
+transformers
+sentencepiece
+# Optional: only for RAG_LLM_BACKEND=qwen-gguf
+# llama-cpp-python
